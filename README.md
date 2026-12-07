@@ -1,12 +1,20 @@
-# Curve-Bike-Management-System
+# Curve Bike Management System
+
+Oracle database for an electric-bike rental business: customers, bikes, rentals, maintenance and reporting, with role-based database users, views, PL/SQL packages, test cases, scheduled jobs and a small Streamlit GUI.
+
+DAMG6210 (Data Management and Database Design) group project, Northeastern University, Spring 2025.
+
+**Design docs:** [UML](Curve%20Bike%20UML.pdf) · [ERD & normalization](Phase%202%20Documents/ERD%20and%20Normalization.pdf) · [DFD](Phase%202%20Documents/DFD%20-%20Cure%20Bike%20Management.pdf) · [Business rules](Phase%202%20Documents/Business%20Rules%20for%20Curve%20Electric%20E.pdf) · [Slides](Curve-Bike-Management-System.pptx)
+
+> The database user passwords in `Admin-CreateUser.sql` and `Admin-Create Other User roles.sql` are placeholders; change them before running. The GUI reads its password from the `BIKE_DB_PASSWORD` environment variable.
 
 Group Number - 15
 
 Team Members : 
-Shubham Bagwe - 002057120
-Siddhesh Sawant - 002058340
-Omkar Salian - 002050108
-Soham Chavan - 002307796
+Shubham Bagwe
+Siddhesh Sawant
+Omkar Salian
+Soham Chavan
 
 
 # Project Database Setup
